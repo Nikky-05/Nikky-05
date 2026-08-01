@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Nikky Bisen</h1>
-<h3 align="center">LLM Engineer | Python Backend Developer | AI & GenAI Enthusiast</h3>
+<h3 align="center">AI Engineer | Python Backend Developer | AI & GenAI Enthusiast</h3>
 
 <p align="center">
   <a href="https://nikkybisen.com" target="_blank">
