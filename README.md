@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About Me
 
-- 💼 LLM Engineer & Python Backend Developer
+- 💼 AI Engineer & Python Backend Developer
 - 🤖 Building AI Agents, RAG Systems & LLM Applications
 - ⚡ Backend development with FastAPI & Flask
 - 📄 Experience with OCR, Document AI & Vector Databases
