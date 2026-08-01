@@ -69,7 +69,7 @@ AI-powered agriculture management system with smart recommendations.
 
 ## 📊 GitHub Stats
 
-![Nikky's GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nikky-05&show_icons=true&theme=github_dark)
+![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nikky-05&show_icons=true&theme=github_dark)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nikky-05&layout=compact&theme=github_dark)
 
