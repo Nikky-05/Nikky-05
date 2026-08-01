@@ -1,92 +1,238 @@
 <h1 align="center">Hi 👋, I'm Nikky Bisen</h1>
-<h3 align="center">AI Engineer | Python Backend Developer | AI & GenAI Enthusiast</h3>
+
+<h3 align="center">
+LLM Engineer | Python Backend Developer | Generative AI Enthusiast
+</h3>
 
 <p align="center">
-  <a href="https://nikkybisen.com" target="_blank">
-    <img src="https://img.shields.io/badge/Portfolio-Visit-blue?style=for-the-badge&logo=google-chrome" />
-  </a>
+Building AI Agents • RAG Systems • FastAPI APIs • OCR Solutions
+</p>
 
-  <a href="https://www.linkedin.com/in/nikky-bisen-4a609115a/" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Nikky%20Bisen-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
-  </a>
+<p align="center">
+
+<a href="https://nikkybisen.com">
+<img src="https://img.shields.io/badge/🌐_Portfolio-Visit-success?style=for-the-badge">
+</a>
+
+<a href="https://www.linkedin.com/in/nikky-bisen-4a609115a/">
+<img src="https://img.shields.io/badge/LinkedIn-Nikky_Bisen-0077B5?style=for-the-badge&logo=linkedin&logoColor=white">
+</a>
+
+<a href="mailto:nkbisane@gmail.com">
+<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail&logoColor=white">
+</a>
+
 </p>
 
 ---
 
-## 👨‍💻 About Me
+# 👨‍💻 About Me
 
-- 💼 AI Engineer & Python Backend Developer
-- 🤖 Building AI Agents, RAG Systems & LLM Applications
-- ⚡ Backend development with FastAPI & Flask
-- 📄 Experience with OCR, Document AI & Vector Databases
-- ☁️ Deploying AI applications on GCP
-- 🌱 Currently exploring Multi-Agent AI Systems
-
----
-
-## 🚀 Tech Stack
-
-### Languages
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
-
-### AI / ML
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white)
-![Transformers](https://img.shields.io/badge/HuggingFace-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black)
-![LangChain](https://img.shields.io/badge/LangChain-black?style=for-the-badge)
-![LangGraph](https://img.shields.io/badge/LangGraph-blue?style=for-the-badge)
-
-### Backend
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi)
-![Flask](https://img.shields.io/badge/Flask-black?style=for-the-badge&logo=flask)
-
-### Databases
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=for-the-badge&logo=postgresql)
-![Redis](https://img.shields.io/badge/Redis-red?style=for-the-badge&logo=redis)
-
-### Cloud & DevOps
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-![GCP](https://img.shields.io/badge/Google_Cloud-4285F4?style=for-the-badge&logo=google-cloud)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
+- 🚀 LLM Engineer & Python Backend Developer
+- 🤖 Building AI Agents & RAG Applications
+- ⚡ FastAPI & Flask Backend Development
+- 📄 OCR & Intelligent Document Processing
+- ☁️ Deploying AI Applications on Google Cloud Platform
+- 🧠 Exploring Multi-Agent Systems
+- 🌱 Passionate about Open Source & AI Innovation
 
 ---
 
-## 🚀 Featured Projects
+# 💻 Tech Stack
 
-### 🤖 LLM API Search Engine
-Natural language API search using RAG, embeddings and vector search.
+## Languages
 
-### 📄 Intelligent OCR System
-AI-powered OCR for PAN, Aadhaar, Driving License and KYC documents.
+<p>
 
-### 🤖 AI Email Generator
-LLM-powered email generation with customizable templates.
+<img src="https://skillicons.dev/icons?i=python,cpp,java,mysql,postgres"/>
 
-### 🌾 Agri AI Platform
-AI-powered agriculture management system with smart recommendations.
+</p>
 
 ---
 
-## 📊 GitHub Stats
+## AI / Machine Learning
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=pytorch,tensorflow"/>
+
+</p>
+
+- Hugging Face Transformers
+- LangChain
+- LangGraph
+- RAG Pipelines
+- Vector Databases
+- Prompt Engineering
+
+---
+
+## Backend
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=fastapi,flask,nodejs"/>
+
+</p>
+
+---
+
+## Database
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=postgres,redis"/>
+
+</p>
+
+---
+
+## Cloud & DevOps
+
+<p>
+
+<img src="https://skillicons.dev/icons?i=docker,gcp,git,github,linux"/>
+
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+## 🤖 LLM API Search Engine
+
+Natural language API search using
+
+- RAG
+- Embeddings
+- Vector Search
+- FastAPI
+
+Repository:
+https://github.com/Nikky-05
+
+---
+
+## 📄 Intelligent OCR Platform
+
+AI-powered OCR supporting
+
+- Aadhaar
+- PAN
+- Driving License
+- Passport
+
+Features
+
+- OCR
+- Face Matching
+- Document Classification
+
+---
+
+## 🤖 AI Email Generator
+
+Generate professional emails using LLMs
+
+Built with
+
+- FastAPI
+- LLM
+- Prompt Engineering
+
+---
+
+## 🌾 Agri AI Platform
+
+AI-powered Agriculture Platform
+
+Features
+
+- AI Chatbot
+- Farmer Management
+- Crop Recommendation
+- Smart Dashboard
+
+---
+
+## 🌐 Portfolio Website
+
+https://nikkybisen.com
+
+---
+
+# 🏆 Achievements
+
+✅ AI Engineer
+
+✅ Python Backend Developer
+
+✅ FastAPI Expert
+
+✅ LLM Applications
+
+✅ RAG Pipelines
+
+✅ OCR Systems
+
+✅ Google Cloud Deployment
+
+---
+
+# 📊 GitHub Activity
+
+I actively build
+
+- 🤖 AI Applications
+- 🧠 LLM Systems
+- ⚡ FastAPI APIs
+- 📄 OCR Platforms
+- 🌾 Agriculture AI
+- ☁️ Cloud Deployments
+
+Explore my repositories to see my latest work.
+
+<!--
+Uncomment when github-readme-stats is working again.
 
 ![GitHub Stats](https://github-readme-stats.vercel.app/api?username=Nikky-05&show_icons=true&theme=github_dark)
 
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Nikky-05&layout=compact&theme=github_dark)
 
----
-
-## 🔥 GitHub Streak
-
 ![GitHub Streak](https://streak-stats.demolab.com?user=Nikky-05&theme=github-dark)
+-->
 
 ---
 
-## 🌐 Connect With Me
+# 🌐 Connect With Me
 
-- 🌍 Portfolio: https://nikkybisen.com
-- 💼 LinkedIn: https://www.linkedin.com/in/nikky-bisen-4a609115a/
-- 📧 Email: nkbisane@gmail.com
+🌍 Portfolio
+
+https://nikkybisen.com
+
+💼 LinkedIn
+
+https://www.linkedin.com/in/nikky-bisen-4a609115a/
+
+📧 Email
+
+nkbisane@gmail.com
 
 ---
 
-⭐ **Thanks for visiting my profile!**
+# 📈 Current Focus
+
+- 🤖 Multi-Agent AI
+- 🧠 LLM Architecture
+- 🚀 Production RAG Systems
+- ⚡ High Performance FastAPI
+- 📄 Intelligent OCR
+- ☁️ Google Cloud AI
+
+---
+
+<p align="center">
+
+⭐ If you like my work, consider following my GitHub profile ⭐
+
+</p>
