@@ -44,7 +44,7 @@ Building AI Agents • RAG Systems • FastAPI APIs • OCR Solutions
 
 <p>
 
-<img src="https://skillicons.dev/icons?i=python,cpp,java,mysql,postgres"/>
+<img src="https://skillicons.dev/icons?i=python,mysql,postgres,html,css,javascript,react,mysql"/>
 
 </p>
 
